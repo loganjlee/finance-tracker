@@ -10,4 +10,4 @@ Personal finance tracking application built with Python
 
 ## Current Status
 
-Phase 0 — Initial project setup.
+Phase 1 : Python bank transactions importers
