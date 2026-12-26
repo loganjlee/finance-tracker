@@ -14,4 +14,4 @@ Personal finance tracking application built with Python
 
 ~~Phase 1 : Python bank transactions importers~~
 
-Phase 2 : Rules
+Phase 2 : Classification rules
