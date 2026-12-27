@@ -10,8 +10,20 @@ Personal finance tracking application built with Python
 
 ## Current Status
 
-~~Phase 0 : Initial project setup~~
+~~Phase 0: Initial project setup~~
 
-~~Phase 1 : Python bank transactions importers~~
+~~Phase 1: Python bank transactions importers~~
 
-Phase 2 : Classification rules
+Phase 2: Classification rules
+
+Phase 3: Database, dashboard and Docker
+
+Phase 4: Automated testing and security
+
+Phase 5: Azure
+
+Phase 6: Cloud security and monitoring
+
+Phase 7: Kubernetes
+
+Phase 8: AI assisted classification
